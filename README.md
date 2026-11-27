@@ -20,11 +20,11 @@ This repository is a comprehensive collection of recent research papers and reso
 
 ## Recent Updates	
 
+🚩 2026/11/27: **Update NeurIPS 2026 Papers**
+
 🚩 2026/11/20: **Update ICML 2026 Papers**
 
 🚩 2026/11/13: **Update EMNLP 2026 Papers**
-
-🚩 2026/11/8: **Update NeurIPS 2026 Papers**
 
 🚩 2026/10/30: **Update AAAI 2026 Papers**
 
@@ -167,6 +167,7 @@ This repository is a comprehensive collection of recent research papers and reso
 | [Closing the Loop: A Control-Theoretic Framework for Provably Stable Time Series Forecasting with LLMs](https://arxiv.org/abs/2602.12756) | [Code](https://github.com/Zh-XY22/F-LLM) | MM 2026 |
 | [Time Series Forecasting via Reasoning: A Slow-Thinking Approach with Reinforcement Fine-Tuned LLMs](https://arxiv.org/abs/2506.10630) | [Code](https://github.com/ustc-time-series/Time-R1) | CIKM 2026 |
 | [SCENARIODIFF: A Scenario-level Guidance Framework for Multimodal Time Series Forecasting--Extended Version](https://arxiv.org/abs/2608.17164) | [Code](https://anonymous.4open.science/r/ScenarioDiff_ICDM-2C4C) | ICDM 2026 |
+| [MSAR: Next-Scale Autoregressive Forecasting for Time Series via Modular Multi-Scale Decoupling](https://arxiv.org/abs/2611.20714) | [Code](https://github.com/Oryxo/MSAR) | NeurIPS 2026 |
 | [Koopman Generative Operators for Efficient Probabilistic Time-Series Forecasting](https://arxiv.org/abs/2611.04760) | [Code](https://github.com/azencot-group/KGO) | NeurIPS 2026 |
 | [TStruct: Learning Shared Temporal Structures for Long-Term Time-Series Forecasting](https://arxiv.org/abs/2610.17864) | [Code](https://github.com/yangzeli/TStruct) | NeurIPS 2026 |
 | [AdaST: Adaptive Coupling for Spatial-Temporal Forecasting](https://arxiv.org/abs/2609.36119) | [Code](https://github.com/LzyFischer/AdaST) | NeurIPS 2026 |
@@ -489,6 +490,7 @@ This repository is a comprehensive collection of recent research papers and reso
 
 | Method Name | Code | Source |
 | ------- | ------ | ---------- |
+| [TiRex-2: Generalizing TiRex to Multivariate Data and Streaming](https://arxiv.org/abs/2607.01204) | [Code](https://github.com/NX-AI/tirex-2) | NeurIPS 2026 Oral |
 | [Align-RAG: Alignment Is All You Need for TSFM In-Context Learning](https://arxiv.org/abs/2608.05571) | [Code](https://github.com/masadi-99/align-rag) | NeurIPS 2026 |
 | [Empowering Time Series Analysis with Large-Scale Multimodal Pretraining](https://arxiv.org/abs/2602.05646) | None | NeurIPS 2026 |
 | [Falcon-X: A Time Series Foundation Model for Heterogeneous Multivariate Modeling](https://arxiv.org/abs/2605.27286) | [Code (API)](https://github.com/ant-intl/Falcon-TST/tree/main/falconx) | NeurIPS 2026 |
