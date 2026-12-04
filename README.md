@@ -20,9 +20,9 @@ This repository is a comprehensive collection of recent research papers and reso
 
 ## Recent Updates	
 
-🚩 2026/11/27: **Update NeurIPS 2026 Papers**
+🚩 2026/12/4: **Update ICML 2026 Papers**
 
-🚩 2026/11/20: **Update ICML 2026 Papers**
+🚩 2026/11/27: **Update NeurIPS 2026 Papers**
 
 🚩 2026/11/13: **Update EMNLP 2026 Papers**
 
@@ -166,7 +166,7 @@ This repository is a comprehensive collection of recent research papers and reso
 | [KairosAgent: Agentic Time Series Forecasting with Fused Semantic Reasoning](https://arxiv.org/abs/2605.30002) | None | EMNLP 2026 |
 | [Closing the Loop: A Control-Theoretic Framework for Provably Stable Time Series Forecasting with LLMs](https://arxiv.org/abs/2602.12756) | [Code](https://github.com/Zh-XY22/F-LLM) | MM 2026 |
 | [Time Series Forecasting via Reasoning: A Slow-Thinking Approach with Reinforcement Fine-Tuned LLMs](https://arxiv.org/abs/2506.10630) | [Code](https://github.com/ustc-time-series/Time-R1) | CIKM 2026 |
-| [SCENARIODIFF: A Scenario-level Guidance Framework for Multimodal Time Series Forecasting--Extended Version](https://arxiv.org/abs/2608.17164) | [Code](https://anonymous.4open.science/r/ScenarioDiff_ICDM-2C4C) | ICDM 2026 |
+| [SCENARIODIFF: A Scenario-level Guidance Framework for Multimodal Time Series Forecasting--Extended Version](https://arxiv.org/abs/2608.17164) | [Code](https://github.com/ttb06/ScenarioDiff) | ICDM 2026 |
 | [MSAR: Next-Scale Autoregressive Forecasting for Time Series via Modular Multi-Scale Decoupling](https://arxiv.org/abs/2611.20714) | [Code](https://github.com/Oryxo/MSAR) | NeurIPS 2026 |
 | [Koopman Generative Operators for Efficient Probabilistic Time-Series Forecasting](https://arxiv.org/abs/2611.04760) | [Code](https://github.com/azencot-group/KGO) | NeurIPS 2026 |
 | [TStruct: Learning Shared Temporal Structures for Long-Term Time-Series Forecasting](https://arxiv.org/abs/2610.17864) | [Code](https://github.com/yangzeli/TStruct) | NeurIPS 2026 |
@@ -195,6 +195,7 @@ This repository is a comprehensive collection of recent research papers and reso
 | [Markovian Linguistic-Temporal Bridge: Unlocking the Potential of LLMs for Time Series Forecasting](https://aclanthology.org/2026.acl-long.1014/) | [Code](https://github.com/sunzju/MGSAA) | ACL 2026 |
 | [TransLLM: A Unified Multi-Task Large Language Model for Urban Transportation via Learnable Prompting](https://aclanthology.org/2026.acl-long.1195/) | [Code](https://github.com/lengjiaming/TransLLM) | ACL 2026 |
 | [TimeSAF: Towards LLM-Guided Semantic Asynchronous Fusion for Time Series Forecasting](https://aclanthology.org/2026.acl-long.1208/) | None | ACL 2026 |
+| [CoGenCast: A Coupled Autoregressive–Flow Generative Framework for Time Series Forecasting](https://arxiv.org/abs/2602.03564) | [Code](https://github.com/ustc-time-series/CoGenCast) | ICML 2026 |
 | [DropoutTS: Sample-Adaptive Dropout for Robust Time Series Forecasting](https://arxiv.org/abs/2601.21726) | [Code](https://github.com/CityMind-Lab/DropoutTS) | ICML 2026 |
 | [What if Tomorrow is the World Cup Final? Counterfactual Time Series Forecasting with Textual Conditions](https://arxiv.org/abs/2605.14422) | [Code](https://github.com/seqml/TADiff) | ICML 2026 |
 | [Not All Frequencies Are Equal: Energy-Adaptive Diffusion for Time Series Forecasting](https://openreview.net/forum?id=4kdkm56U5b) | [Code](https://github.com/KurohaneNioko/EADiff) | ICML 2026 |
@@ -210,6 +211,7 @@ This repository is a comprehensive collection of recent research papers and reso
 | [MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned Reasoning](https://arxiv.org/abs/2602.03164) | [Code](https://github.com/Xiaoyu-Tao/MemCast-TS) | ICML 2026 |
 | [DistMatch: Adaptive Binning via Distribution Matching for Robust Sequential Conformal](https://arxiv.org/abs/2606.00690) | [Code](https://github.com/enver1323/dist_match_conformal) | ICML 2026 |
 | [U-Cast: A Surprisingly Simple and Efficient Frontier Probabilistic AI Weather Forecasting](https://arxiv.org/abs/2604.09041) | [Code](https://github.com/Rose-STL-Lab/u-cast) | ICML 2026 |
+| [TFRBench: A Reasoning Benchmark for Evaluating Forecasting Systems](https://arxiv.org/abs/2604.05364) | None | ICML 2026 |
 | [KUMA: A Novel Framework with Koopman Separation and Efficient Multilevel Extraction in Time Series Forecasting](https://icml.cc/virtual/2026/poster/64743) | None | ICML 2026 |
 | [Do Time Series Foundation Model Benchmarks Hide Regime-Dependent Failures? Evidence from Traffic Speed Forecasting](https://arxiv.org/abs/2606.18367) | None | ICML 2026 |
 | [From Text to Forecasts: Bridging Modality Gap with Temporal Evolution Semantic Space](https://arxiv.org/abs/2603.12664) | None | ICML 2026 |
@@ -556,6 +558,7 @@ This repository is a comprehensive collection of recent research papers and reso
 | [ProCTI: Prototype-Refined Global Conditioning for Diffusion-Based Time Series Imputation](https://arxiv.org/abs/2609.37632) | [Code](https://github.com/fariza25/ProCTI) | NeurIPS 2026 |
 | [Online Irregular Multivariate Time Series Forecasting via Uncertainty-Driven Dual-Expert Calibration](https://doi.org/10.1145/3770855.3817729) | [Code](https://github.com/HaonanWen/Under-Cali) | KDD 2026 |
 | [MH-GIN: Multi-scale Heterogeneous Graph-based Imputation Network for AIS Data](https://www.vldb.org/pvldb/vol19/p170-li.pdf) | [Code](https://github.com/hyLiu1994/MH-GIN) | VLDB 2026 |
+| [Bridging Time and Frequency: A Joint Modeling Framework for Irregular Multivariate Time Series Forecasting](https://arxiv.org/abs/2602.00582) | [Code](https://github.com/decisionintelligence/TFMixer) | ICML 2026 |
 | [HELIX: Hybrid Encoding with Learnable Identity and Cross-dimensional Synthesis for Time Series Imputation](https://arxiv.org/abs/2605.02278) | [Code](https://github.com/milaogou/HELIX) | ICML 2026 Spotlight |
 | [Latent Laplace Diffusion for Irregular Multivariate Time Series](https://arxiv.org/abs/2605.19805) | [Code](https://github.com/pixelhero98/LLapDiffusion) | ICML 2026 |
 | [QuITE: Query-Based Irregular Time Series Embedding](https://arxiv.org/abs/2605.28166) | [Code](https://github.com/Meaningfull9502/QuITE) | ICML 2026 |
