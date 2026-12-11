@@ -20,9 +20,9 @@ This repository is a comprehensive collection of recent research papers and reso
 
 ## Recent Updates	
 
-🚩 2026/12/4: **Update ICML 2026 Papers**
+🚩 2026/12/11: **Update ICML 2026 Papers**
 
-🚩 2026/11/27: **Update NeurIPS 2026 Papers**
+🚩 2026/12/11: **Update NeurIPS 2026 Papers**
 
 🚩 2026/11/13: **Update EMNLP 2026 Papers**
 
@@ -167,6 +167,8 @@ This repository is a comprehensive collection of recent research papers and reso
 | [Closing the Loop: A Control-Theoretic Framework for Provably Stable Time Series Forecasting with LLMs](https://arxiv.org/abs/2602.12756) | [Code](https://github.com/Zh-XY22/F-LLM) | MM 2026 |
 | [Time Series Forecasting via Reasoning: A Slow-Thinking Approach with Reinforcement Fine-Tuned LLMs](https://arxiv.org/abs/2506.10630) | [Code](https://github.com/ustc-time-series/Time-R1) | CIKM 2026 |
 | [SCENARIODIFF: A Scenario-level Guidance Framework for Multimodal Time Series Forecasting--Extended Version](https://arxiv.org/abs/2608.17164) | [Code](https://github.com/ttb06/ScenarioDiff) | ICDM 2026 |
+| [OrangeTree: A Linear and Tree-based Time Series Forecasting Model Supporting Multiple Input and Output Lengths](https://arxiv.org/abs/2611.31905) | [Code](https://github.com/Tang-Yiqi/OrangeTree) | NeurIPS 2026 |
+| [Robust Residual Correction via Selective Deployment for Time Series Forecasting](https://arxiv.org/abs/2512.22428) | [Code](https://github.com/cruiseresearchgroup/CRC) | NeurIPS 2026 |
 | [MSAR: Next-Scale Autoregressive Forecasting for Time Series via Modular Multi-Scale Decoupling](https://arxiv.org/abs/2611.20714) | [Code](https://github.com/Oryxo/MSAR) | NeurIPS 2026 |
 | [Koopman Generative Operators for Efficient Probabilistic Time-Series Forecasting](https://arxiv.org/abs/2611.04760) | [Code](https://github.com/azencot-group/KGO) | NeurIPS 2026 |
 | [TStruct: Learning Shared Temporal Structures for Long-Term Time-Series Forecasting](https://arxiv.org/abs/2610.17864) | [Code](https://github.com/yangzeli/TStruct) | NeurIPS 2026 |
@@ -437,6 +439,7 @@ This repository is a comprehensive collection of recent research papers and reso
 | [LEFT: Learnable Fusion of Tri-view Tokens for Unsupervised Time Series Anomaly Detection](https://doi.org/10.1145/3770855.3818044) | [Code](https://github.com/DezhengWang/Left) | KDD 2026 |
 | [TimeRadar: A Domain-Rotatable Foundation Model for Time Series Anomaly Detection](https://doi.org/10.1145/3770855.3818062) | [Code](https://github.com/mala-lab/TimeRadar) | KDD 2026 |
 | [KDSelector: A Framework of Knowledge-Enhanced and Data-Efficient Selector Learning for Anomaly Detection Model Selection in Time Series](https://www.vldb.org/pvldb/vol19/p1935-wang.pdf) | [Code](https://github.com/chenyuanTKCY/KDSelectorAlgorithm) | VLDB 2026 |
+| [Cluster-Aware Causal Mixer for Online Anomaly Detection in Multivariate Time Series](https://arxiv.org/abs/2506.00188) | [Code](https://github.com/MNmurad/Cluster-Aware-Causal-Mixer-for-Online-Anomaly-Detection-in-Multivariate-Time-Series) | ICML 2026 |
 | [TimeRCD: Towards Foundation Models for Zero-Shot Time Series Anomaly Detection](https://arxiv.org/abs/2509.21190) | [Code](https://github.com/thu-sail-lab/Time-RCD) | ICML 2026 |
 | [IMPACT: Influence Modeling for Open-Set Time Series Anomaly Detection](https://arxiv.org/abs/2603.29183) | [Code](https://github.com/mala-lab/IMPACT) | ICML 2026 |
 | [AnomSeer: Reinforcing Multimodal LLMs to Reason for Time-Series Anomaly Detection](https://arxiv.org/abs/2602.08868) | None | ICML 2026 |
@@ -552,6 +555,7 @@ This repository is a comprehensive collection of recent research papers and reso
 | Method Name | Code | Source |
 | ------- | ------ | ---------- |
 | [FADTI: Fourier and Attention Driven Diffusion for Multivariate Time Series Imputation](https://arxiv.org/abs/2512.15116) | [Code](https://github.com/RazeenLI/FADTI) | ICDM 2026 |
+| [CVTA: Cross-Variable Temporal Attention for Multivariate Irregular Time Series Prediction](https://arxiv.org/abs/2610.25584) | None | NeurIPS 2026 |
 | [Discretizing Continuous Time Series for Imputation with Masked Diffusion Training](https://arxiv.org/abs/2608.19119) | None | NeurIPS 2026 |
 | [HyFAD: Hybrid Time-Frequency Diffusion with Frequency-Aware Embedding for Time Series Imputation](https://arxiv.org/abs/2606.05239) | [Code](https://github.com/hongfangao/HyFAD) | NeurIPS 2026 |
 | [Probabilistic Circuits for Irregular Multivariate Time Series Forecasting](https://arxiv.org/abs/2604.27814) | [Code](https://anonymous.4open.science/r/CircuITS-for-IMTS-8EED) | NeurIPS 2026 |
@@ -626,6 +630,7 @@ This repository is a comprehensive collection of recent research papers and reso
 | ------- | ------ | ---------- |
 | [HALT: Hallucination Assessment via Log-probs as Time series](https://arxiv.org/abs/2602.02888) | None | EMNLP 2026 |
 | [Grammar of the Wave: Towards Explainable Multivariate Time Series Event Detection via Neuro-Symbolic VLM Agents](https://arxiv.org/abs/2603.11479) | [Code](https://github.com/cw-wan/SELA) | EMNLP 2026 |
+| [The Dynamic-Probabilistic Consistency Gap in Chaotic Surrogate Modeling](https://arxiv.org/abs/2605.31547) | [Code](https://github.com/aherz/kaffee-dpc) | NeurIPS 2026 |
 | [A Set-Sequence Model for Time Series](https://arxiv.org/abs/2505.11243) | None | NeurIPS 2026 |
 | [CAST: Causal Anchored Simplex Transport for Distribution-Valued Time Series](https://arxiv.org/abs/2605.16919) | [Code](https://anonymous.4open.science/r/Causal-Anchored-Simplex-Transport-8775) | NeurIPS 2026 |
 | [Direct Estimation of Schrödinger Bridge Time-Series Drifts: Finite-Sample, Asymptotic, and Adaptive Guarantees](https://arxiv.org/abs/2605.05432) | None | NeurIPS 2026 |
@@ -656,6 +661,7 @@ This repository is a comprehensive collection of recent research papers and reso
 
 | Method Name | Code | Source |
 | ------- | ------ | ---------- |
+| [Breaking Feature Collapse in Self-Supervised Time Series Encoders](https://arxiv.org/abs/2611.20981) | [Code](https://github.com/oetu/otisv2) | NeurIPS 2026 |
 | [OTIS: Learning High-Quality Time Series Features With Tiny Encoders](https://arxiv.org/abs/2410.07299) | [Code](https://github.com/oetu/otis) | NeurIPS 2026 |
 | [STEP: Learning STructured Embeddings for Progressive Time Series](https://arxiv.org/abs/2605.31061) | [Code](https://github.com/LucasStill/STEP) | NeurIPS 2026 |
 | [Adaptive Prototypical Contrastive Learning for Time Series Clustering](https://doi.org/10.1145/3770855.3817773) | [Code (partial)](https://github.com/William-Liwei/APCL) | KDD 2026 |
@@ -708,6 +714,7 @@ This repository is a comprehensive collection of recent research papers and reso
 
 | Method Name | Code | Source |
 | ------- | ------ | ---------- |
+| [Predictive Surprise as Self-Grounding Concept Bottleneck for Interpretable Time Series](https://arxiv.org/abs/2611.12955) | [Code](https://github.com/Sachithx/ConceptTime) | NeurIPS 2026 |
 | [Empowering VLMs for Few-Shot Multimodal Time Series Classification via Tailored Agentic Reasoning](https://arxiv.org/abs/2605.09395) | [Code](https://github.com/HuangJW0821/MarsTSC) | MM 2026 |
 | [AnchorMoE: Interpretable Time Series Classification via Anchor-Routed MoE](https://doi.org/10.1145/3770855.3817786) | [Code](https://github.com/kuxit/AnchorMoE) | KDD 2026 |
 | [ZARA: Training-Free Motion Time-Series Reasoning via Evidence-Grounded LLM Agents](https://aclanthology.org/2026.acl-long.684/) | [Code](https://github.com/cruiseresearchgroup/ZARA) | ACL 2026 |
