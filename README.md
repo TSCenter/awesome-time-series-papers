@@ -612,8 +612,11 @@ This repository is a comprehensive collection of recent research papers and reso
 | [Visualization-Oriented Progressive Time Series Transformation](https://dl.acm.org/doi/10.1145/3769841) | [Code](https://github.com/ChenXin360104/PIVOT) | SIGMOD 2026 |
 | [TimeBridge: Better Diffusion Prior Design with Bridge Models for Time Series Generation](https://arxiv.org/abs/2408.06672) | [Code](https://github.com/JinseongP/TimeBridge) | KDD 2026 |
 | [Instruction-based Time Series Editing](https://arxiv.org/abs/2508.01504) | [Code](https://github.com/JiaxingQiu/InstructTime) | KDD 2026 |
+| [Directional Time Series Editing via Retrieval-Guided Jacobian-Vector Inference](https://dl.acm.org/doi/10.1145/3770855.3817865) | [Code](https://github.com/AmethystQ/JAVELIN) | KDD 2026 |
 | [Predictability-Aware Compression and Decompression Framework for Multichannel Time Series Data with Latent Seasonality](https://arxiv.org/abs/2506.00614) | None | WWW 2026 |
 | [TimeMar: Multi-Scale Autoregressive Modeling for Unconditional Time Series Generation](https://arxiv.org/abs/2601.11184) | None | WWW 2026 |
+| [CTBench: Cryptocurrency Time Series Generation Benchmark](https://arxiv.org/abs/2508.02758) | [Code](https://github.com/MilleXi/CTBench) | ICLR 2026 |
+| [CMS-VAE: A Strategy-aware Variational AutoEncoder for High-Fidelity Crypto Market Simulation](https://dl.acm.org/doi/10.1145/3768292.3771253) | None | ICAIF 2025 |
 | [CoFinDiff: Controllable Financial Diffusion Model for Time Series Generation](https://arxiv.org/abs/2503.04164) | None | IJCAI 2025 |
 | [The Best of Both Worlds: On Repairing Timestamps and Attribute Values for Multivariate Time Series](https://dl.acm.org/doi/10.1145/3725367) | [Code](https://github.com/erssss/TAVhub) | SIGMOD 2025 |
 | [Largest Triangle Sampling for Visualizing Time Series in Database](https://dl.acm.org/doi/10.1145/3709699) | [Code](https://github.com/apache/iotdb/tree/research/LTS-visualization) | SIGMOD 2025 |
