@@ -164,6 +164,8 @@ This repository is a comprehensive collection of recent research papers and reso
 
 | Method Name | Code | Source |
 | ------- | ------ | ---------- |
+| [CC-Time: Cross-Model and Cross-Modality Time Series Forecasting](https://arxiv.org/abs/2508.12235) | [Code](https://github.com/decisionintelligence/CC-Time) | ICDE 2027 |
+| [TS-Fault: Benchmarking Time Series Forecasters Against Structural Faults](https://arxiv.org/abs/2606.18539) | [Code](https://github.com/Ray-zyy/TS-Fault) | ICDE 2027 |
 | [WPBench: A Comprehensive Benchmark for Wind Power Forecasting](https://arxiv.org/abs/2609.24444) | None | ICDE 2027 |
 
 ### 2026
