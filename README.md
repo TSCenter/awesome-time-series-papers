@@ -437,6 +437,7 @@ This repository is a comprehensive collection of recent research papers and reso
 
 | Method Name | Code | Source |
 | ------- | ------ | ---------- |
+| [HCFM: Helmholtz Component Flow Matching for Time Series Anomaly Detection](https://arxiv.org/abs/2610.25059) | [Code](https://github.com/TrustAIoT/HCFM__time-series-anomaly/) | ICDE 2027 |
 | [COMET: Codebook-based Online-adaptive Multi-scale Embedding for Time-series Anomaly Detection](https://arxiv.org/abs/2602.01635) | None | NeurIPS 2026 |
 | [Detect, Explain, Interpret: An End-to-End Benchmark for Time Series Anomaly Detection, Explainability and Interpretability](https://arxiv.org/abs/2610.01168) | [Code](https://github.com/scality/shad) | NeurIPS 2026 |
 | [STAR: Boosting Time Series Foundation Models for Anomaly Detection through State-aware Adapter](https://arxiv.org/abs/2510.16014) | [Code](https://github.com/chy181/STAR) | NeurIPS 2026 |
@@ -600,6 +601,7 @@ This repository is a comprehensive collection of recent research papers and reso
 
 | Method Name | Code | Source |
 | ------- | ------ | ---------- |
+| [IG-FM: Imputation-Guided Flow Matching for Multivariate Time-Series Generation](https://arxiv.org/abs/2612.23917) | None | ICDE 2027 |
 | [UPLOTS: A Unified Pretrained Language Model for Constrained Time-series Generation](https://arxiv.org/abs/2606.10466) | [Code](https://github.com/cruiseresearchgroup/UPLOTS) | CIKM 2026 |
 | [A Locally Tokenized Generative Model for Robust Time-Series Watermarking](https://arxiv.org/abs/2608.19727) | None | NeurIPS 2026 |
 | [E4GEN: Event-level Explainable Extreme-Enhanced Time-series Generation](https://arxiv.org/abs/2606.01634) | [Code](https://anonymous.4open.science/r/E4GEN) | NeurIPS 2026 |
