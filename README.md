@@ -20,6 +20,8 @@ This repository is a comprehensive collection of recent research papers and reso
 
 ## Recent Updates	
 
+🚩 2026/12/18: **Add ICDE 2027 Papers**
+
 🚩 2026/12/11: **Update ICML 2026 Papers**
 
 🚩 2026/12/11: **Update NeurIPS 2026 Papers**
@@ -157,6 +159,12 @@ This repository is a comprehensive collection of recent research papers and reso
 
 
 ## Time Series Forecasting
+
+### 2027
+
+| Method Name | Code | Source |
+| ------- | ------ | ---------- |
+| [WPBench: A Comprehensive Benchmark for Wind Power Forecasting](https://arxiv.org/abs/2609.24444) | None | ICDE 2027 |
 
 ### 2026
 
