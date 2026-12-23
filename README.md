@@ -773,6 +773,7 @@ This repository is a comprehensive collection of recent research papers and reso
 | Repository Name | Link | Description |
 | --------------- | ---- | ----------- |
 | [PyPOTS: A Python Toolbox for Data Mining on Partially-Observed Time Series](https://github.com/WenjieDu/PyPOTS) | [GitHub](https://github.com/WenjieDu/PyPOTS) | Python toolbox for time series |
+| [Fracast-0](https://github.com/ztxtech/fracast-0) | [GitHub](https://github.com/ztxtech/fracast-0) | 85K-parameter pretrained time series foundation model with a browser demo |
 | [FOST from Microsoft](https://github.com/microsoft/FOST) | [GitHub](https://github.com/microsoft/FOST) | Forecasting toolbox |
 | [PyTorch Forecasting](https://github.com/jdb78/pytorch-forecasting) | [GitHub](https://github.com/jdb78/pytorch-forecasting) | Time series forecasting with PyTorch |
 | [A collection of time series prediction methods](https://github.com/LongxingTan/Time-series-prediction) | [GitHub](https://github.com/LongxingTan/Time-series-prediction) | Collection of methods |
