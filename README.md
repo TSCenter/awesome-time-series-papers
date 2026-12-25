@@ -20,6 +20,8 @@ This repository is a comprehensive collection of recent research papers and reso
 
 ## Recent Updates	
 
+🚩 2026/12/25: **Add VLDB 2027 Papers**
+
 🚩 2026/12/18: **Add ICDE 2027 Papers**
 
 🚩 2026/12/11: **Update ICML 2026 Papers**
@@ -506,6 +508,8 @@ This repository is a comprehensive collection of recent research papers and reso
 
 | Method Name | Code | Source |
 | ------- | ------ | ---------- |
+| [QUALS: Corpus Equilibrium for Universal Forecasting via Pattern Quantization and Learnability Synchronization](https://arxiv.org/abs/2609.20156) | [Code](https://github.com/GestaltCogTeam/QUALS) | VLDB 2027 |
+| [EIDOS: Latent-Space Predictive Learning for Time Series Foundation Models](https://arxiv.org/abs/2602.14024) | [Code](https://github.com/Zhouxx0101/EIDOS) | VLDB 2027 |
 | [TiRex-2: Generalizing TiRex to Multivariate Data and Streaming](https://arxiv.org/abs/2607.01204) | [Code](https://github.com/NX-AI/tirex-2) | NeurIPS 2026 Oral |
 | [Align-RAG: Alignment Is All You Need for TSFM In-Context Learning](https://arxiv.org/abs/2608.05571) | [Code](https://github.com/masadi-99/align-rag) | NeurIPS 2026 |
 | [Empowering Time Series Analysis with Large-Scale Multimodal Pretraining](https://arxiv.org/abs/2602.05646) | None | NeurIPS 2026 |
