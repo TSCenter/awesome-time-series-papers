@@ -789,6 +789,7 @@ This repository is a comprehensive collection of recent research papers and reso
 | [aeon](https://github.com/aeon-toolkit/aeon) | [GitHub](https://github.com/aeon-toolkit/aeon) | Time series machine learning toolkit |
 | [tsai](https://github.com/timeseriesAI/tsai) | [GitHub](https://github.com/timeseriesAI/tsai) | Deep learning for time series |
 | [Time Series Library (TSLib)](https://github.com/thuml/Time-Series-Library) | [GitHub](https://github.com/thuml/Time-Series-Library) | Deep time series model library |
+| [ohlcv-transformer: 1.189B Financial Conformer](https://github.com/Ultron09/ohlcv-transformer) | [GitHub](https://github.com/Ultron09/ohlcv-transformer) | Multi-scale RevIN Conformer & 90GB Parquet streaming pipeline for multi-horizon time-series forecasting |
 | AION Forecast Audit | [Checklist](https://github.com/ztxtech/aion/blob/Orca/skills/ztxtech-aion-forecast-audit/SKILL.md) | No-install checklist for comparing forecast errors on shared samples and reporting coverage by horizon |
 
 
